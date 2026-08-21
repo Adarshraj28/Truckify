@@ -1,6 +1,6 @@
 # cargolink - Turning empty trucks into earning assets
 
-cargolink is a next-generation logistics platform connecting Vendors and Drivers with AI-powered route optimization, cost prediction, and secure payments.
+Cargolink is a next-generation logistics platform connecting Vendors and Drivers with AI-powered route optimization, cost prediction, and secure payments.
 
 ## Features
 - **AI Logistics Engine**: Powered by Google Gemini for cost prediction and driver matching.
